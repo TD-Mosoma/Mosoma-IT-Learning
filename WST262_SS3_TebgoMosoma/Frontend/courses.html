@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mosoma IT Learning</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Courses Section -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Our Courses</h2>
+    <div class="row" id="courses-container">
+      <!-- Dynamic course content will be injected here -->
+       <div class="course">
+      <h3 class="course-title">Web Development</h3>
+      <div class="course-details">
+        <p>Learn how to build websites using HTML, CSS, and JavaScript.</p>
+        <p>Duration: 6 weeks</p>
+        <p>Mode: Self-paced</p>
+        <p>Prerequisites: Basic computer literacy</p>
+        <img src="Frontend\images\Image 1.jfif" alt="Web Development Course"/>
+      </div>
+    </div>
+
+    <div class="course">
+      <h3 class="course-title">Cybersecurity</h3>
+      <div class="course-details">
+        <p>Master the essentials of cybersecurity to protect networks and systems.</p>
+        <p>Duration: 8 weeks</p>
+        <p>Mode: Instructor-led</p>
+        <p>Prerequisites: Networking fundamentals</p>
+        <img src="Frontend\images\Image 2.jfif" alt="Cyber Security Course"/>
+      </div>
+    </div>
+
+    <div class="course">
+      <h3 class="course-title">Data Science</h3>
+      <div class="course-details">
+        <p>Gain the skills needed to analyze and visualize data using Python and R.</p>
+        <p>Duration: 10 weeks</p>
+        <p>Mode: Self-paced</p>
+        <p>Prerequisites: Basic math & programming</p>
+        <img src="Frontend\images\Image 3.jfif" alt="Data Science Course"/>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Modal for Course Details -->
+  <div class="modal fade" id="courseModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-3">
+    <p>&copy; 2025 STAIO Higher Education | All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap & JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

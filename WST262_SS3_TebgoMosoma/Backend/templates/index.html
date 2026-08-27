@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Mosoma IT Learning{% endblock %}
+
+{% block content %}
+    <!-- Hero Section -->
+    <header class="text-center bg-light py-5">
+        <h1 class="display-4">Welcome to Our Online Learning Platform</h1>
+        <p class="lead">Unlock your potential with expert-led courses tailored for your success.</p>
+        <a href="{{ url_for('courses') }}" class="btn btn-primary btn-lg">Explore Courses</a>
+        <a href="{{ url_for('contact') }}" class="btn btn-outline-primary btn-lg">Contact Us</a>
+    </header>
+
+    <!-- Features Section -->
+    <section class="container my-5">
+        <h2 class="text-center mb-4">What We Offer</h2>
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Online IT Courses</h3>
+                    <p>Choose from a variety of IT courses that will equip you for the future.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Flexibility</h3>
+                    <p>Study at your own pace with hours that fit your schedule.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from internationally recognized professionals with years of experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+  <section id="testimonials" class="container my-5">
+    <h2 class="text-center mb-4">What Our Students Say</h2>
+    <div id="testimonial-container" class="text-center">
+      <!-- Dynamic testimonials will be loaded here -->
+       "“Amazing courses, very practical!” – Tebogo M.",
+    "“Flexible schedule made it so easy to learn.” – Lerato L.",
+    "“The instructors are top-notch!” – Benjamin M.",
+    </div>
+  </section>
+{% endblock %}

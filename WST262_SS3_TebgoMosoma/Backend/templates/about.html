@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}About Us | Mosoma IT Learning{% endblock %}
+
+{% block content %}
+    <!-- About Us Section -->
+    <section class="container my-5">
+        <h1 class="text-center">About Us</h1>
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <p>
+                    Welcome to our Online Learning Platform, your trusted destination for high-quality IT courses tailored for the modern digital landscape.
+                    Whether you're looking to launch a tech career or upgrade your skills, we provide expert-led training on programming, cybersecurity, data science, and more.
+                </p>
+                <p>
+                    Our flexible learning options, engaging content, and supportive community ensure that you receive practical knowledge that translates into real-world success.
+                </p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="{{ url_for('static', filename='images/Image 5.jpg') }}" alt="IT Courses Online" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission and Vision -->
+    <section class="container my-5">
+        <h2 class="text-center">Our Mission and Vision</h2>
+        <p class="text-center">
+            Our mission is to provide accessible and high-quality IT education that empowers individuals and businesses in a rapidly evolving digital world.
+            We aim to be a global leader in tech education, fostering innovation and professional growth.
+        </p>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="container my-5">
+        <h2 class="text-center">Why Choose Us?</h2>
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Flexible Learning</h3>
+                    <p>Study at your own pace with self-guided or instructor-led courses.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Expert Instructors</h3>
+                    <p>Gain insights from industry professionals with years of experience.</p>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card p-4">
+                    <h3>Career Advancement</h3>
+                    <p>Develop in-demand skills and earn certifications to propel your career.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <img src="{{ url_for('static', filename='images/Image 6.jpg') }}" alt="Why Choose Us" class="img-fluid rounded">
+        </div>
+    </section>
+{% endblock %}
